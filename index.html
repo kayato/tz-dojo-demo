@@ -899,7 +899,50 @@
         padding-bottom: 50px
       }
     }
-  </style>
+  
+      /*SCH-START*/
+      /* スケジュール(スマホは曜日タブ、PCは1週間を横に並べる) */
+      .sch-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px }
+      .sch-notes p { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 14px; color: var(--mute) }
+      .sch-notes b { color: var(--navy) }
+      .sch-tools { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; margin-top: 24px }
+      .sch-filter { display: flex; gap: 8px; flex-wrap: wrap }
+      .sch-filter button { font: inherit; font-size: 14px; font-weight: 700; padding: 7px 16px; border-radius: 999px; border: 2px solid var(--line); background: #fff; color: var(--navy); cursor: pointer }
+      .sch-filter button.on { background: var(--navy); border-color: var(--navy); color: #fff }
+      .sch-days { display: none; gap: 6px; margin-top: 16px }
+      .sch-days button { flex: 1; font: inherit; font-weight: 700; font-size: 16px; padding: 10px 0; border-radius: 10px; border: 2px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; position: relative }
+      .sch-days button.on { background: var(--navy); border-color: var(--navy); color: #fff }
+      .sch-days button .today { position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%); width: 5px; height: 5px; border-radius: 50%; background: var(--accent) }
+      .sch-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin-top: 16px }
+      .sch-day { background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden }
+      .sch-day h3 { background: var(--navy); color: #fff; font-size: 16px; text-align: center; padding: 6px 0; position: relative }
+      .sch-day h3 .tag { font-size: 11px; font-weight: 700; background: var(--accent); color: #fff; border-radius: 999px; padding: 0 8px; margin-left: 6px }
+      .sch-day ul { list-style: none; padding: 8px }
+      .sch-item { border-left: 4px solid var(--navy); background: var(--bg); border-radius: 8px; padding: 8px 10px; margin-bottom: 8px }
+      .sch-item.kids { border-left-color: var(--accent) }
+      .sch-item.free { border-left-color: #b8c0cd; background: #fff; border: 1px dashed #b8c0cd; border-left-width: 4px }
+      .sch-item time { display: block; font-weight: 900; color: var(--navy); font-size: 14px; letter-spacing: .02em }
+      .sch-item .nm { display: block; font-weight: 700; font-size: 14px; color: var(--ink); line-height: 1.5; margin-top: 1px }
+      .sch-item .meta { display: block; font-size: 12px; color: var(--mute); margin-top: 2px }
+      .sch-item .chk { display: inline-block; background: #fff1c2; color: #6b4e00; font-size: 11px; font-weight: 700; border-radius: 4px; padding: 0 6px; margin-left: 4px }
+      .sch-close { text-align: center; font-size: 13px; font-weight: 700; color: var(--mute); padding: 2px 0 10px }
+      .sch-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--mute); margin-top: 16px }
+      .sch-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px }
+      @media (max-width: 1100px) { .sch-week { grid-template-columns: repeat(4, 1fr) } }
+      @media (max-width: 760px) {
+        .sch-notes { grid-template-columns: 1fr }
+        .sch-days { display: flex }
+        .sch-week { grid-template-columns: 1fr; margin-top: 12px }
+        .sch-day { display: none }
+        .sch-day.on { display: block }
+        .sch-day h3 { display: none }
+        .sch-item { padding: 12px 14px }
+        .sch-item time { font-size: 17px }
+        .sch-item .nm { font-size: 16px }
+        .sch-item .meta { font-size: 13px }
+      }
+      /*SCH-END*/
+    </style>
 </head>
 
 <body>
@@ -1166,16 +1209,117 @@
       </div>
     </section>
 
-    <!-- スケジュール -->
+    <!-- スケジュール(scripts/build_schedule.py で生成) -->
     <section class="sched" id="schedule">
       <div class="wrap">
         <span class="eyebrow">SCHEDULE</span>
         <h2>所沢道場のクラススケジュール</h2>
-        <div class="box">
-          <a href="images/schedule.png" target="_blank" rel="noopener"><img src="images/schedule.png"
-              alt="所沢道場のクラススケジュール表(キックボクシング、空手、柔術、レスリングなど)" loading="lazy" width="1400" height="900"></a>
-          <p class="note">※ 審査や試合により、休館となる場合がございます。<br>※ デモでは現行サイトの画像を表示しています。本番ではコース別の文字の表にします。</p>
+        <div class="sch-notes">
+          <p><b>毎日全クラス・施設通い放題!</b><br>会員の方は全クラス参加可能です。設備が広いのでフリースペース(自主練・筋トレのスペース)はクラス中も含めて全時間開放しています。選手には午前中も解放しています。いつでも練習できます!</p>
+          <p><b>キックボクシング・空手・柔術・グラップリング・MMA・レスリングまで用意しました!</b><br>各クラス途中参加、途中退場も可能ですので、仕事で遅れる場合なども参加してください。同じ日にキッククラスと柔術の参加も可能です。最短で上達することが出来ます。</p>
         </div>
+        <div class="sch-tools">
+          <div class="sch-filter" role="group" aria-label="クラスの絞り込み">
+            <button class="on" data-f="all">すべて</button>
+            <button data-f="kids">キッズ</button>
+            <button data-f="adult">中学生〜大人</button>
+          </div>
+        </div>
+        <div class="sch-days" role="tablist" aria-label="曜日">
+          <button data-d="mon" role="tab">月</button>
+          <button data-d="tue" role="tab">火</button>
+          <button data-d="wed" role="tab">水</button>
+          <button data-d="thu" role="tab">木</button>
+          <button data-d="fri" role="tab">金</button>
+          <button data-d="sat" role="tab">土</button>
+          <button data-d="sun" role="tab">日</button>
+        </div>
+        <div class="sch-week">
+          <div class="sch-day" data-d="mon">
+            <h3>月</h3>
+            <ul>
+              <li class="sch-item free" data-a="free"><time>14:00–19:30</time><span class="nm">フリーマット</span><span class="meta">二階</span></li>
+              <li class="sch-item kids" data-a="kids"><time>16:00–17:00</time><span class="nm">キッズ空手クラス</span><span class="meta">一階 ・ 市川/加藤</span></li>
+              <li class="sch-item kids" data-a="kids"><time>17:00–18:00</time><span class="nm">高学年空手クラス</span><span class="meta">一階 ・ 市川/加藤</span></li>
+              <li class="sch-item adult" data-a="adult"><time>18:00–19:20</time><span class="nm">中学/高校/一般 空手/キック/フリー</span><span class="meta">一階 ・ 小川</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–20:30</time><span class="nm">キックボクシング ビギナークラス</span><span class="meta">一階 ・ 小川</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–21:30</time><span class="nm">柔術クラス</span><span class="meta">二階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>20:30–22:00</time><span class="nm">スパーリング フリークラス</span><span class="meta">一階</span></li>
+            </ul>
+            <p class="sch-close">22:00 閉館</p>
+          </div>
+          <div class="sch-day" data-d="tue">
+            <h3>火</h3>
+            <ul>
+              <li class="sch-item free" data-a="free"><time>14:00–19:30</time><span class="nm">フリーマット</span><span class="meta">二階</span></li>
+              <li class="sch-item kids" data-a="kids"><time>17:30–18:30</time><span class="nm">キッズレスリング 初心者クラス</span><span class="meta">一階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–21:30</time><span class="nm">レスリング MMAクラス</span><span class="meta">一階 ・ 高木RYOコーチ</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–21:30</time><span class="nm">柔術ビギナークラス</span><span class="meta">二階</span></li>
+            </ul>
+            <p class="sch-close">22:00 閉館</p>
+          </div>
+          <div class="sch-day" data-d="wed">
+            <h3>水</h3>
+            <ul>
+              <li class="sch-item free" data-a="free"><time>14:00–19:30</time><span class="nm">フリーマット</span><span class="meta">二階</span></li>
+              <li class="sch-item kids" data-a="kids"><time>16:00–17:00</time><span class="nm">キッズ空手クラス</span><span class="meta">一階 ・ 市川/小川</span></li>
+              <li class="sch-item kids" data-a="kids"><time>17:00–18:00</time><span class="nm">高学年空手クラス</span><span class="meta">一階 ・ 市川/小川</span></li>
+              <li class="sch-item adult" data-a="adult"><time>18:00–19:20</time><span class="nm">中学/高校/一般 空手/キック/フリー</span><span class="meta">一階 ・ 小川</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–20:30</time><span class="nm">キックボクシング テクニッククラス</span><span class="meta">一階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–21:30</time><span class="nm">ノーギクラス グラップリング</span><span class="meta">二階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>20:30–22:00</time><span class="nm">スパーリング フリークラス</span><span class="meta">一階</span></li>
+            </ul>
+            <p class="sch-close">22:00 閉館</p>
+          </div>
+          <div class="sch-day" data-d="thu">
+            <h3>木</h3>
+            <ul>
+              <li class="sch-item free" data-a="free"><time>14:00–19:30</time><span class="nm">フリーマット</span><span class="meta">二階</span></li>
+              <li class="sch-item kids" data-a="kids"><time>16:00–17:00</time><span class="nm">キッズミットクラス</span><span class="meta">一階 ・ 加藤</span></li>
+              <li class="sch-item kids" data-a="kids"><time>17:00–18:00</time><span class="nm">少年選手クラス</span><span class="meta">一階 ・ 加藤</span></li>
+              <li class="sch-item adult" data-a="adult"><time>18:00–19:20</time><span class="nm">中学/高校/一般 空手/キック/フリー</span><span class="meta">一階 ・ 加藤</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–20:30</time><span class="nm">キックボクシング ビギナークラス</span><span class="meta">一階 ・ 加藤</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–21:30</time><span class="nm">柔術ビギナークラス</span><span class="meta">二階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>20:30–22:00</time><span class="nm">スパーリング フリークラス</span><span class="meta">一階</span></li>
+            </ul>
+            <p class="sch-close">22:00 閉館</p>
+          </div>
+          <div class="sch-day" data-d="fri">
+            <h3>金</h3>
+            <ul>
+              <li class="sch-item free" data-a="free"><time>14:00–21:30</time><span class="nm">フリーマット</span><span class="meta">二階</span></li>
+              <li class="sch-item kids" data-a="kids"><time>17:30–18:30</time><span class="nm">キッズレスリング 選手クラス</span><span class="meta">一階 ・ 野口先生</span></li>
+              <li class="sch-item adult" data-a="adult"><time>18:30–19:30</time><span class="nm">パーソナルレスリング(選手希望者のみ)</span><span class="meta">一階 ・ 野口先生</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–20:30</time><span class="nm">レスリングクラス</span><span class="meta">一階 ・ 野口先生</span></li>
+              <li class="sch-item adult" data-a="adult"><time>20:30–21:30</time><span class="nm">MMAクラス</span><span class="meta">一階</span></li>
+            </ul>
+            <p class="sch-close">22:00 閉館</p>
+          </div>
+          <div class="sch-day" data-d="sat">
+            <h3>土</h3>
+            <ul>
+              <li class="sch-item free" data-a="free"><time>14:00–19:30</time><span class="nm">フリーマット</span><span class="meta">二階</span></li>
+              <li class="sch-item kids" data-a="kids"><time>15:00–16:00</time><span class="nm">幼年空手クラス</span><span class="meta">一階 ・ 市川</span></li>
+              <li class="sch-item kids" data-a="kids"><time>16:00–17:00</time><span class="nm">キッズ空手クラス</span><span class="meta">一階 ・ 小川/市川</span></li>
+              <li class="sch-item kids" data-a="kids"><time>17:00–18:00</time><span class="nm">高学年空手クラス</span><span class="meta">一階 ・ 小川/市川</span></li>
+              <li class="sch-item adult" data-a="adult"><time>18:00–19:20</time><span class="nm">中学/高校/一般 空手/キック/フリー</span><span class="meta">一階 ・ 加藤/市川</span></li>
+              <li class="sch-item adult" data-a="adult"><time>18:00–22:00</time><span class="nm">筋トレクラス スパーリング フリークラス<span class="chk">要確認</span></span><span class="meta">一階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>19:30–21:30</time><span class="nm">柔術クラス</span><span class="meta">二階</span></li>
+            </ul>
+            <p class="sch-close">22:00 閉館</p>
+          </div>
+          <div class="sch-day" data-d="sun">
+            <h3>日</h3>
+            <ul>
+              <li class="sch-item kids" data-a="kids"><time>9:00–10:30</time><span class="nm">キッズ柔術</span><span class="meta">一階 ・ 越後先生</span></li>
+              <li class="sch-item adult" data-a="adult"><time>9:00–12:00</time><span class="nm">柔術クラス グラップリング</span><span class="meta">二階</span></li>
+              <li class="sch-item adult" data-a="adult"><time>10:30–12:30</time><span class="nm">選手練習 MMAクラス(出稽古歓迎・不定期)<span class="chk">要確認</span></span><span class="meta">一階</span></li>
+            </ul>
+            <p class="sch-close">12:00 閉館</p>
+          </div>
+        </div>
+        <p class="sch-legend"><span><i style="background:var(--accent)"></i>キッズのクラス</span><span><i style="background:var(--navy)"></i>中学生〜大人のクラス</span><span><i style="background:#fff;border:1px dashed #b8c0cd"></i>自由練習(フリーマット)</span></p>
+        <p class="small">※ 審査や試合により、休館となる場合がございます。<br>※ デモ用の表示: 現行サイトのスケジュール画像から文字に起こしました。「要確認」は、元の画像の内容に食い違いがある箇所です。<a href="images/schedule.png" target="_blank" rel="noopener" style="text-decoration:underline">元の画像を見る</a></p>
       </div>
     </section>
 
@@ -1335,7 +1479,31 @@
       panels.forEach(p => p.classList.toggle('on', p.id === 'panel-' + k));
     }
     picks.forEach(p => p.addEventListener('click', () => { show(p.dataset.tab); document.getElementById('panel-' + p.dataset.tab).scrollIntoView({ behavior: 'smooth', block: 'start' }) }));
-  </script>
+  
+    /*SCHJS-START*/
+    // スケジュール: 曜日タブ(スマホ)と絞り込み
+    (function () {
+      const days = document.querySelectorAll('.sch-day'), tabs = document.querySelectorAll('.sch-days button'), fs = document.querySelectorAll('.sch-filter button');
+      const order = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+      const jst = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
+      const today = order[jst.getDay()];
+      function showDay(d) {
+        days.forEach(x => x.classList.toggle('on', x.dataset.d === d));
+        tabs.forEach(x => { x.classList.toggle('on', x.dataset.d === d); x.setAttribute('aria-selected', x.dataset.d === d) });
+      }
+      tabs.forEach(b => {
+        b.addEventListener('click', () => showDay(b.dataset.d));
+        if (b.dataset.d === today) { const i = document.createElement('i'); i.className = 'today'; b.appendChild(i) }
+      });
+      days.forEach(x => { if (x.dataset.d === today) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = '今日'; x.querySelector('h3').appendChild(t) } });
+      fs.forEach(b => b.addEventListener('click', () => {
+        fs.forEach(x => x.classList.toggle('on', x === b));
+        document.querySelectorAll('.sch-item').forEach(li => { li.style.display = (b.dataset.f === 'all' || li.dataset.a === b.dataset.f || (li.dataset.a === 'free')) ? '' : 'none' });
+      }));
+      showDay(today);
+    })();
+    /*SCHJS-END*/
+</script>
 </body>
 
 </html>
