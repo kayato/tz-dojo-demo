@@ -3,50 +3,66 @@
 
 <head>
   <meta charset="UTF-8">
-<meta name="robots" content="noindex,nofollow">
+  <meta name="robots" content="noindex,nofollow"><!-- デモ用。本番公開時に削除する -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SSKK所沢道場｜子供の礼儀・心・体を育てる。大人の健康づくりにも。</title>
-  <meta name="description"
-    content="埼玉県所沢市の格闘技道場。子供の礼儀・心・体づくりから、大人の健康・運動不足解消、本格的に強くなりたい方まで。見学は無料、体験は1,000円(高校生以下は無料)。">
+  <title>所沢の格闘技道場｜子供の空手・キックボクシング・柔術｜SSKK所沢道場</title>
+  <meta name="description" content="埼玉県所沢市の格闘技道場。子供の礼儀・心・体づくりから、大人の健康づくり、本格的に強くなりたい方まで。見学は無料です。">
+  <!-- 本番では canonical を https://tz-dojo.com/ にする -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="SSKK所沢道場">
+  <meta property="og:title" content="所沢の格闘技道場｜子供の空手・キックボクシング・柔術｜SSKK所沢道場">
+  <meta property="og:description" content="子供の礼儀・心・体づくりから、大人の健康づくり、本格的に強くなりたい方まで。見学は無料です。">
+  <meta property="og:url" content="https://tz-dojo.com/">
+  <meta property="og:image" content="https://tz-dojo.com/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
     rel="stylesheet">
+
+  <script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsActivityLocation",
+  "name":"SSKK所沢道場",
+  "description":"埼玉県所沢市の格闘技道場。空手・キックボクシング・柔術・レスリング。子供から大人まで。",
+  "url":"https://tz-dojo.com/",
+  "telephone":"+81-70-8441-6154",
+  "image":"https://tz-dojo.com/ogp.jpg",
+  "address":{"@type":"PostalAddress","postalCode":"359-0034","addressRegion":"埼玉県","addressLocality":"所沢市","streetAddress":"東新井町253 山二ビル","addressCountry":"JP"},
+  "geo":{"@type":"GeoCoordinates","latitude":35.79528,"longitude":139.47057},
+  "amenityFeature":[{"@type":"LocationFeatureSpecification","name":"駐車場(20台)","value":true},{"@type":"LocationFeatureSpecification","name":"トレーニング施設","value":true},{"@type":"LocationFeatureSpecification","name":"シャワー","value":true}],
+  "sameAs":["https://www.instagram.com/sskkdojo/"]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"初心者でも大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、心と身体を鍛えて心身ともに健康を目指していきましょう。"}},
+    {"@type":"Question","name":"年齢制限はありますか？","acceptedAnswer":{"@type":"Answer","text":"子供から大人まで鍛えられるので、小学生でもご高齢の方でも大丈夫です。心配な方はご相談ください。"}},
+    {"@type":"Question","name":"女性でも大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"もちろんです。ダイエットや運動不足解消で始められる方もいらっしゃいますので、お気軽にお越しください。"}},
+    {"@type":"Question","name":"体験・見学をしたいのですが","acceptedAnswer":{"@type":"Answer","text":"年齢・性別問わず受付けております。運動できる服装、替えの下着、飲み物、タオルをご用意してお持ちください。見学は完全無料、体験会は1,000円(高校生以下は無料)です。"}},
+    {"@type":"Question","name":"道場は使い放題ですか？","acceptedAnswer":{"@type":"Answer","text":"道場の会員は、クラスに参加し放題になります。"}},
+    {"@type":"Question","name":"駐車場はありますか？","acceptedAnswer":{"@type":"Answer","text":"はい、車20台分の駐車スペースがあり、会員の方は自由に利用可能です。自転車のスペースもあります。"}}
+  ]
+}
+</script>
+
   <style>
-    /* ===== 配色(デモ用に3案を切り替え可能) ===== */
-    :root,
-    [data-theme="a"] {
-      --dark: #14233f;
-      --accent: #d62828;
-      --accent-d: #b01e1e;
-      --on-accent: #fff;
-      --tint: #fdf4f3;
-      --soft: #ffb8b8
-    }
-
-    [data-theme="b"] {
-      --dark: #0b4450;
-      --accent: #ee7a3e;
-      --accent-d: #c9601f;
-      --on-accent: #fff;
-      --tint: #eef8f6;
-      --soft: #ffd3bd
-    }
-
-    [data-theme="c"] {
-      --dark: #0f3a78;
-      --accent: #f5b400;
-      --accent-d: #b98400;
-      --on-accent: #1b1b1b;
-      --tint: #f0f5ff;
-      --soft: #ffe28a
-    }
-
+    /* ===== 配色: 紺(基本) + オレンジ(行動ボタンだけ) + 白とグレー。LINEの緑はLINEボタンのみ ===== */
     :root {
+      --navy: #14233f;
       --ink: #1f2937;
-      --mute: #5b6675;
-      --line: #e6e9ef;
-      --green: #06c755
+      --mute: #566070;
+      --accent: #d04a0c;
+      --accent-d: #b03f09;
+      --bg: #f4f6f9;
+      --line: #e3e7ee;
+      --white: #fff;
+      --green: #06c755;
     }
 
     * {
@@ -56,19 +72,21 @@
     }
 
     html {
-      scroll-behavior: smooth
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px
     }
 
     body {
       font-family: "Noto Sans JP", system-ui, sans-serif;
       color: var(--ink);
-      line-height: 1.8;
+      line-height: 1.85;
+      font-size: 16px;
       background: #fff;
       -webkit-font-smoothing: antialiased
     }
-
     img {
       max-width: 100%;
+      height: auto;
       display: block
     }
 
@@ -84,24 +102,29 @@
     }
 
     section {
-      padding: 72px 0
+      padding: 76px 0
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: var(--navy);
+      line-height: 1.4
     }
 
     h2 {
-      font-size: clamp(24px, 3.4vw, 34px);
-      line-height: 1.4;
-      color: var(--dark);
+      font-size: clamp(24px, 3.3vw, 34px);
       font-weight: 900;
       letter-spacing: .02em
     }
 
     .eyebrow {
-      display: inline-block;
-      color: var(--accent-d);
+      display: block;
+      color: var(--mute);
       font-weight: 700;
-      font-size: 13px;
-      letter-spacing: .15em;
-      margin-bottom: 8px
+      font-size: 12px;
+      letter-spacing: .2em;
+      margin-bottom: 6px
     }
 
     .lead {
@@ -110,49 +133,52 @@
       max-width: 720px
     }
 
+    .gray {
+      background: var(--bg)
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 14px 26px;
-      border-radius: 999px;
+      padding: 15px 28px;
+      border-radius: 10px;
       font-weight: 700;
-      font-size: 16px;
+      font-size: 17px;
       transition: .2s;
       border: 2px solid transparent;
-      cursor: pointer
+      cursor: pointer;
+      line-height: 1.3;
+      text-align: center
     }
 
     .btn-primary {
       background: var(--accent);
-      color: var(--on-accent);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, .18)
+      color: #fff
     }
 
     .btn-primary:hover {
-      background: var(--accent-d);
-      transform: translateY(-1px)
+      background: var(--accent-d)
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--navy);
+      border-color: var(--navy)
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: #fff
     }
 
     .btn-line {
       background: var(--green);
-      color: #fff
+      color: #06260f
     }
 
     .btn-line:hover {
-      filter: brightness(.93)
-    }
-
-    .btn-ghost {
-      background: #fff;
-      color: var(--dark);
-      border-color: var(--dark)
-    }
-
-    .btn-ghost:hover {
-      background: var(--dark);
-      color: #fff
+      filter: brightness(.94)
     }
 
     /* header */
@@ -160,8 +186,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(255, 255, 255, .96);
-      backdrop-filter: blur(8px);
+      background: #fff;
       border-bottom: 1px solid var(--line)
     }
 
@@ -169,30 +194,31 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      height: 66px;
       gap: 16px
     }
 
     .hd img {
-      height: 38px;
+      height: 36px;
       width: auto
     }
 
     nav ul {
       display: flex;
-      gap: 22px;
+      gap: 24px;
       list-style: none;
       font-size: 14px;
       font-weight: 500
     }
 
     nav a:hover {
-      color: var(--accent-d)
+      color: var(--accent)
     }
 
     .hd .btn {
       padding: 9px 18px;
-      font-size: 14px
+      font-size: 14px;
+      border-radius: 8px
     }
 
     @media(max-width:900px) {
@@ -201,59 +227,36 @@
       }
     }
 
-    /* hero */
+    /* ファーストビュー: 写真は加工せず、文字は白地に置く */
     .hero {
-      position: relative;
-      color: #fff;
-      min-height: 580px;
-      display: flex;
-      align-items: flex-end;
-      padding: 0
+      padding: 36px 0 56px
     }
 
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: url(images/hero.webp) center/cover
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(0, 0, 0, .15) 0%, rgba(10, 20, 40, .85) 100%)
-    }
-
-    .hero .wrap {
-      position: relative;
-      z-index: 1;
-      padding-top: 120px;
-      padding-bottom: 52px
-    }
-
-    .hero .tag {
-      display: inline-block;
-      background: var(--accent);
-      color: var(--on-accent);
-      font-weight: 700;
-      font-size: 14px;
-      padding: 4px 14px;
-      border-radius: 999px;
-      margin-bottom: 16px
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 40px;
+      align-items: center
     }
 
     .hero h1 {
-      font-size: clamp(30px, 5.4vw, 56px);
-      line-height: 1.3;
+      font-size: clamp(28px, 3.6vw, 44px);
       font-weight: 900;
-      text-shadow: 0 2px 16px rgba(0, 0, 0, .35)
+      letter-spacing: .01em
     }
 
-    .hero p {
-      margin-top: 16px;
-      max-width: 620px;
-      font-size: clamp(15px, 2vw, 18px)
+    .hero h1 span {
+      display: block;
+      font-size: .5em;
+      font-weight: 700;
+      color: var(--mute);
+      margin-top: 10px;
+      letter-spacing: .02em
+    }
+
+    .hero .sub {
+      margin-top: 18px;
+      color: var(--ink)
     }
 
     .hero .cta {
@@ -263,49 +266,56 @@
       gap: 12px
     }
 
-    .facts {
-      background: var(--dark);
-      color: #fff
-    }
-
-    .facts ul {
+    .chips {
       list-style: none;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      text-align: center
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px
     }
 
-    .facts li {
-      padding: 16px 8px;
-      border-left: 1px solid rgba(255, 255, 255, .15);
-      font-size: 14px
+    .chips li {
+      background: var(--bg);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px
     }
 
-    .facts li:first-child {
-      border-left: 0
+    .hero-photo {
+      position: relative
     }
 
-    .facts b {
-      display: block;
-      font-size: 17px;
-      color: var(--soft)
+    .hero-photo img {
+      width: 100%;
+      aspect-ratio: 3/2;
+      object-fit: cover;
+      border-radius: 20px
     }
 
-    @media(max-width:700px) {
-      .facts ul {
-        grid-template-columns: repeat(2, 1fr)
+    @media(max-width:900px) {
+      .hero {
+        padding: 0 0 44px
       }
 
-      .facts li:nth-child(3) {
-        border-left: 0
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 22px
+      }
+
+      .hero-photo {
+        order: -1;
+        margin: 0 -20px
+      }
+
+      .hero-photo img {
+        border-radius: 0;
+        aspect-ratio: 4/3
       }
     }
 
-    /* courses */
-    .courses {
-      background: var(--tint)
-    }
-
+    /* コース */
     .course-pick {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -315,10 +325,10 @@
 
     .pick {
       position: relative;
-      border-radius: 18px;
+      border-radius: 16px;
       overflow: hidden;
       color: #fff;
-      min-height: 260px;
+      min-height: 250px;
       display: flex;
       align-items: flex-end;
       isolation: isolate;
@@ -346,7 +356,7 @@
       position: absolute;
       inset: 0;
       z-index: -1;
-      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30%, rgba(10, 20, 40, .9))
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(10, 20, 40, .88))
     }
 
     .pick:hover img {
@@ -358,24 +368,17 @@
     }
 
     .pick .in {
-      padding: 20px
-    }
-
-    .pick small {
-      font-weight: 700;
-      letter-spacing: .1em;
-      color: var(--soft)
+      padding: 18px 20px
     }
 
     .pick h3 {
-      font-size: clamp(20px, 2.3vw, 26px);
-      line-height: 1.35;
-      margin: 2px 0 4px
+      color: #fff;
+      font-size: clamp(20px, 2.2vw, 24px);
+      margin-bottom: 2px
     }
 
     .pick p {
-      font-size: 14px;
-      opacity: .95
+      font-size: 14px
     }
 
     .pick .go {
@@ -383,10 +386,10 @@
       margin-top: 8px;
       font-size: 13px;
       font-weight: 700;
-      background: var(--accent);
-      color: var(--on-accent);
-      border-radius: 999px;
-      padding: 2px 12px
+      background: #fff;
+      color: var(--navy);
+      border-radius: 6px;
+      padding: 1px 10px
     }
 
     @media(max-width:800px) {
@@ -395,18 +398,17 @@
       }
 
       .pick {
-        min-height: 200px
+        min-height: 190px
       }
     }
 
     .panel {
       display: none;
-      margin-top: 34px;
+      margin-top: 30px;
       background: #fff;
-      border-radius: 22px;
-      padding: 34px;
-      border: 1px solid var(--line);
-      box-shadow: 0 10px 30px rgba(20, 35, 63, .06)
+      border-radius: 20px;
+      padding: 32px;
+      border: 1px solid var(--line)
     }
 
     .panel.on {
@@ -421,9 +423,7 @@
     }
 
     .panel-head h3 {
-      font-size: clamp(22px, 2.8vw, 30px);
-      color: var(--dark);
-      line-height: 1.4
+      font-size: clamp(22px, 2.7vw, 28px)
     }
 
     .panel-head p {
@@ -432,26 +432,32 @@
     }
 
     .panel-head img {
-      border-radius: 16px;
+      border-radius: 14px;
       width: 100%;
-      height: 280px;
+      height: 270px;
       object-fit: cover
     }
 
-    .panel-head .for {
+    .price-line {
       display: inline-block;
-      background: var(--tint);
-      color: var(--accent-d);
+      margin-top: 14px;
       font-weight: 700;
-      font-size: 13px;
-      border-radius: 999px;
-      padding: 2px 14px;
-      margin-bottom: 8px
+      color: var(--navy);
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 4px 14px;
+      font-size: 14px
+    }
+
+    .price-line a {
+      color: var(--accent);
+      text-decoration: underline;
+      margin-left: 6px
     }
 
     @media(max-width:800px) {
       .panel {
-        padding: 20px
+        padding: 18px
       }
 
       .panel-head {
@@ -459,27 +465,27 @@
       }
 
       .panel-head img {
-        height: 220px;
+        height: 210px;
         order: -1
       }
     }
 
     .cls-title {
-      margin: 30px 0 14px;
+      margin: 28px 0 12px;
       font-weight: 900;
-      color: var(--dark);
-      font-size: 18px
+      color: var(--navy);
+      font-size: 17px
     }
 
     .cls-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 16px
+      gap: 14px
     }
 
     .cls {
       border: 1px solid var(--line);
-      border-radius: 14px;
+      border-radius: 12px;
       overflow: hidden;
       background: #fff;
       position: relative
@@ -492,20 +498,20 @@
     }
 
     .cls .tx {
-      padding: 14px 16px 18px
+      padding: 12px 16px 16px
     }
 
     .cls h4 {
-      color: var(--dark);
+      color: var(--navy);
       font-size: 16px;
       line-height: 1.5
     }
 
     .cls p {
-      font-size: 13.5px;
+      font-size: 14px;
       color: var(--mute);
       line-height: 1.7;
-      margin-top: 4px
+      margin-top: 2px
     }
 
     .tmp {
@@ -523,60 +529,60 @@
       margin-top: 22px;
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 14px;
       align-items: center;
       font-size: 14px;
       color: var(--mute)
     }
 
-    .also {
-      margin-top: 18px;
-      font-size: 14px;
-      color: var(--mute);
-      background: var(--tint);
-      border-radius: 10px;
-      padding: 10px 16px
+    .panel .foot a.t {
+      text-decoration: underline
     }
 
-    /* reasons */
+    .also {
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--mute)
+    }
+
+    /* 理由 */
     .reasons {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      margin-top: 36px
+      gap: 20px;
+      margin-top: 32px
     }
 
     .reason {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 28px;
-      box-shadow: 0 8px 24px rgba(20, 35, 63, .06)
+      background: var(--bg);
+      border-radius: 16px;
+      padding: 26px
     }
 
     .reason .n {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: var(--on-accent);
       font-weight: 900;
-      display: grid;
-      place-items: center;
-      font-size: 20px;
-      margin-bottom: 14px
+      color: var(--accent);
+      font-size: 15px;
+      letter-spacing: .1em
     }
 
     .reason h3 {
-      color: var(--dark);
       font-size: 19px;
-      margin-bottom: 8px;
-      line-height: 1.5
+      margin: 4px 0 8px
     }
 
     .reason p {
       font-size: 15px;
       color: var(--mute)
+    }
+
+    .voice {
+      margin-top: 20px;
+      border: 2px dashed #b8c0cd;
+      border-radius: 14px;
+      padding: 18px 22px;
+      color: var(--mute);
+      font-size: 14px
     }
 
     @media(max-width:800px) {
@@ -585,94 +591,13 @@
       }
     }
 
-    /* schedule */
-    .sched {
-      background: var(--tint)
-    }
-
-    .sched .box {
-      background: #fff;
-      border-radius: 18px;
-      padding: 18px;
-      margin-top: 26px;
-      border: 1px solid var(--line)
-    }
-
-    .sched .note {
-      font-size: 13px;
-      color: var(--mute);
-      margin-top: 10px
-    }
-
-    /* instructors */
-    .insts {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-      margin-top: 30px
-    }
-
-    .ins {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      overflow: hidden
-    }
-
-    .ins img {
-      width: 100%;
-      aspect-ratio: 3/4;
-      object-fit: cover;
-      object-position: top
-    }
-
-    .ins .tx {
-      padding: 12px 14px 16px
-    }
-
-    .ins .role {
-      color: var(--accent-d);
-      font-weight: 700;
-      font-size: 12px
-    }
-
-    .ins h3 {
-      color: var(--dark);
-      font-size: 17px;
-      line-height: 1.4
-    }
-
-    .ins p {
-      font-size: 13px;
-      color: var(--mute);
-      line-height: 1.6;
-      margin-top: 4px
-    }
-
-    .ins.lead-i {
-      grid-column: span 1;
-      border: 2px solid var(--accent)
-    }
-
-    @media(max-width:1000px) {
-      .insts {
-        grid-template-columns: repeat(3, 1fr)
-      }
-    }
-
-    @media(max-width:600px) {
-      .insts {
-        grid-template-columns: repeat(2, 1fr)
-      }
-    }
-
-    /* fee */
+    /* 料金 */
     .fee-table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 28px;
+      margin-top: 26px;
       background: #fff;
-      border-radius: 14px;
+      border-radius: 12px;
       overflow: hidden;
       border: 1px solid var(--line)
     }
@@ -685,14 +610,16 @@
     }
 
     .fee-table th {
-      background: #f3f6fb;
-      color: var(--dark);
-      width: 45%
+      background: var(--bg);
+      color: var(--navy);
+      width: 45%;
+      font-weight: 700
     }
 
     .fee-table td {
       font-weight: 700;
-      font-size: 18px
+      font-size: 18px;
+      color: var(--navy)
     }
 
     .fee-table tr:last-child th,
@@ -709,7 +636,7 @@
 
     .checks li::before {
       content: "✔";
-      color: var(--accent-d);
+      color: var(--accent);
       margin-right: 8px;
       font-weight: 900
     }
@@ -720,50 +647,88 @@
       margin-top: 14px
     }
 
-    /* flow / faq */
-    .flow {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 30px
-    }
-
-    .flow div {
+    /* スケジュール */
+    .sched .box {
       background: #fff;
-      border-radius: 14px;
-      padding: 22px;
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 24px;
       border: 1px solid var(--line)
     }
 
-    .flow .s {
-      color: var(--accent-d);
-      font-weight: 900;
+    .sched .note {
       font-size: 13px;
-      letter-spacing: .15em
+      color: var(--mute);
+      margin-top: 10px
     }
 
-    .flow h3 {
-      color: var(--dark);
-      margin: 4px 0 6px
+    /* 指導員 */
+    .insts {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-top: 28px
     }
 
-    @media(max-width:800px) {
-      .flow {
-        grid-template-columns: 1fr
+    .ins {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden
+    }
+
+    .ins img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      object-position: top
+    }
+
+    .ins .tx {
+      padding: 12px 14px 16px
+    }
+
+    .ins .role {
+      color: var(--mute);
+      font-weight: 700;
+      font-size: 12px
+    }
+
+    .ins h3 {
+      font-size: 17px
+    }
+
+    .ins p {
+      font-size: 13px;
+      color: var(--mute);
+      line-height: 1.6;
+      margin-top: 4px
+    }
+
+    @media(max-width:1000px) {
+      .insts {
+        grid-template-columns: repeat(3, 1fr)
       }
     }
 
+    @media(max-width:600px) {
+      .insts {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    /* FAQ */
     details {
       background: #fff;
       border: 1px solid var(--line);
-      border-radius: 12px;
+      border-radius: 10px;
       padding: 16px 20px;
-      margin-top: 12px
+      margin-top: 10px
     }
 
     summary {
       font-weight: 700;
-      color: var(--dark);
+      color: var(--navy);
       cursor: pointer
     }
 
@@ -773,24 +738,99 @@
       font-size: 15px
     }
 
-    /* access */
+    /* 体験 */
+    .trial {
+      background: var(--navy);
+      color: #fff
+    }
+
+    .trial h2 {
+      color: #fff
+    }
+
+    .trial .eyebrow {
+      color: #aebbd3
+    }
+
+    .trial .lead {
+      color: #d5deee
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 28px
+    }
+
+    .flow div {
+      background: rgba(255, 255, 255, .08);
+      border-radius: 14px;
+      padding: 20px
+    }
+
+    .flow .s {
+      color: #aebbd3;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: .15em
+    }
+
+    .flow h3 {
+      color: #fff;
+      margin: 2px 0 4px;
+      font-size: 18px
+    }
+
+    .flow p {
+      font-size: 14px;
+      color: #d5deee
+    }
+
+    .trial .cta {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px
+    }
+
+    .trial .tel {
+      display: block;
+      margin-top: 14px;
+      font-size: 14px;
+      color: #d5deee
+    }
+
+    .trial .tel b {
+      font-size: 22px;
+      color: #fff;
+      margin-left: 6px
+    }
+
+    @media(max-width:800px) {
+      .flow {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* アクセス */
     .access {
       display: grid;
       grid-template-columns: 1fr 1.2fr;
-      gap: 36px;
-      margin-top: 28px
+      gap: 34px;
+      margin-top: 26px
     }
 
     .access dl {
       display: grid;
-      grid-template-columns: 80px 1fr;
+      grid-template-columns: 76px 1fr;
       gap: 10px 14px;
       font-size: 15px
     }
 
     .access dt {
       font-weight: 700;
-      color: var(--dark)
+      color: var(--navy)
     }
 
     .access iframe {
@@ -806,38 +846,17 @@
       }
     }
 
-    .final {
-      background: var(--dark);
-      color: #fff;
-      text-align: center
-    }
-
-    .final h2 {
-      color: #fff
-    }
-
-    .final .cta {
-      margin-top: 26px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      justify-content: center
-    }
-
-    .tel {
-      font-size: 28px;
-      font-weight: 900;
-      color: var(--soft);
-      margin-top: 18px;
-      display: block
-    }
-
     footer {
-      background: #0b1a36;
-      color: #aab6cc;
-      padding: 28px 0;
+      background: #0d1830;
+      color: #b6c0d4;
+      padding: 30px 0;
       font-size: 13px;
-      text-align: center
+      text-align: center;
+      line-height: 1.9
+    }
+
+    footer a {
+      text-decoration: underline
     }
 
     .bar {
@@ -851,7 +870,7 @@
 
       .bar {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1.3fr 1fr;
         position: fixed;
         bottom: 0;
         left: 0;
@@ -861,175 +880,130 @@
       }
 
       .bar a {
-        padding: 14px;
+        padding: 14px 8px;
         text-align: center;
-        font-weight: 700;
-        color: #fff
+        font-weight: 700
       }
 
       .bar a:first-child {
         background: var(--accent);
-        color: var(--on-accent)
+        color: #fff
       }
 
       .bar a:last-child {
-        background: var(--green)
+        background: var(--green);
+        color: #06260f
       }
 
       body {
         padding-bottom: 50px
       }
     }
-
-    /* デモ用 配色切り替え */
-    .theme {
-      position: fixed;
-      left: 12px;
-      bottom: 64px;
-      z-index: 80;
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 8px 10px;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
-      font-size: 12px
-    }
-
-    .theme b {
-      display: block;
-      margin-bottom: 4px;
-      color: var(--mute)
-    }
-
-    .theme button {
-      border: 2px solid #fff;
-      outline: 1px solid var(--line);
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      cursor: pointer;
-      margin-right: 4px
-    }
-
-    .theme button.on {
-      outline: 2px solid #000
-    }
-
-    .theme .a {
-      background: linear-gradient(135deg, #14233f 50%, #d62828 50%)
-    }
-
-    .theme .b {
-      background: linear-gradient(135deg, #0b4450 50%, #ee7a3e 50%)
-    }
-
-    .theme .c {
-      background: linear-gradient(135deg, #0f3a78 50%, #f5b400 50%)
-    }
   </style>
 </head>
 
-<body data-theme="a">
+<body>
 
   <header>
     <div class="wrap hd">
       <a href="#top"><img src="images/logo.png" alt="SSKK所沢道場"></a>
-      <nav>
+      <nav aria-label="メインメニュー">
         <ul>
           <li><a href="#courses">コース・クラス</a></li>
+          <li><a href="#fee">料金</a></li>
           <li><a href="#schedule">スケジュール</a></li>
           <li><a href="#instructor">指導員</a></li>
-          <li><a href="#fee">料金</a></li>
           <li><a href="#faq">よくある質問</a></li>
           <li><a href="#access">アクセス</a></li>
         </ul>
       </nav>
-      <a class="btn btn-primary" href="#taiken">無料見学・体験</a>
+      <a class="btn btn-primary" href="#taiken">無料で見学・体験</a>
     </div>
   </header>
 
   <main id="top">
 
+    <!-- ファーストビュー -->
     <div class="hero">
-      <div class="wrap">
-        <span class="tag">所沢 ／ 子供から大人まで</span>
-        <h1>礼儀・心・体を育てる。<br>所沢の格闘技道場</h1>
-        <p>空手・キックボクシング・柔術・レスリングなど。お子さまの成長から、大人の健康づくり、本格的に強くなりたい方まで。初めての方も安心して通えます。</p>
-        <div class="cta">
-          <a class="btn btn-primary" href="#taiken">無料の見学・体験はこちら</a>
-          <a class="btn btn-line" href="https://lin.ee/Tqu5nBt">公式LINEで相談</a>
+      <div class="wrap hero-grid">
+        <div>
+          <h1>所沢で、子供の礼儀・心・体を育てる格闘技道場<span>空手・キックボクシング・柔術・レスリング。大人の健康づくりにも。</span></h1>
+          <p class="sub">初めての方、女性、お子さまも通えます。まずは見学から、お気軽にどうぞ。</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#taiken">無料で見学・体験する</a>
+            <a class="btn btn-outline" href="https://lin.ee/Tqu5nBt">LINEで質問する</a>
+          </div>
+          <ul class="chips">
+            <li>見学は無料</li>
+            <li>高校生以下は体験も無料</li>
+            <li>全クラス参加OK</li>
+            <li>駐車場20台</li>
+          </ul>
         </div>
-      </div>
-    </div>
-    <div class="facts">
-      <div class="wrap">
-        <ul>
-          <li><b>見学は無料</b>体験は1,000円(高校生以下は無料)</li>
-          <li><b>全クラス参加OK</b>月謝だけで通い放題</li>
-          <li><b>筋トレ施設も使い放題</b>1・2階を自由に利用</li>
-          <li><b>駐車場20台</b>会員の方は自由に利用可</li>
-        </ul>
+        <div class="hero-photo">
+          <img src="images/hero.webp" alt="SSKK所沢道場で、先生と並んで笑顔の子供たち" width="1920" height="1280"
+            fetchpriority="high">
+        </div>
       </div>
     </div>
 
     <!-- コース → クラス -->
-    <section class="courses" id="courses">
+    <section class="gray" id="courses">
       <div class="wrap">
         <span class="eyebrow">COURSE &amp; CLASS</span>
         <h2>あなたに合うコースを選んでください</h2>
-        <p class="lead">3つのコースから選ぶと、そのコースのクラスが表示されます。月謝は共通で、全てのクラスに参加できます。</p>
+        <p class="lead">選ぶと、そのコースのクラスが表示されます。全てのクラスに参加できます。</p>
 
-        <div class="course-pick" role="tablist">
-          <button class="pick on" data-tab="kids" role="tab">
+        <div class="course-pick" role="tablist" aria-label="コースを選ぶ">
+          <button class="pick on" data-tab="kids" role="tab" aria-selected="true">
             <img src="images/kids-smile.webp" alt="" loading="lazy">
-            <div class="in"><small>KIDS</small>
+            <div class="in">
               <h3>キッズ</h3>
               <p>礼儀・自信・心と身体の強さを育てる</p><span class="go">クラスを見る</span>
             </div>
           </button>
-          <button class="pick" data-tab="health" role="tab">
+          <button class="pick" data-tab="health" role="tab" aria-selected="false">
             <img src="images/girls.webp" alt="" loading="lazy">
-            <div class="in"><small>HEALTH</small>
+            <div class="in">
               <h3>健康・初心者</h3>
-              <p>運動不足の解消、ストレス発散に(大人)</p><span class="go">クラスを見る</span>
+              <p>大人の運動不足解消、ストレス発散に</p><span class="go">クラスを見る</span>
             </div>
           </button>
-          <button class="pick" data-tab="fight" role="tab">
+          <button class="pick" data-tab="fight" role="tab" aria-selected="false">
             <img src="images/mma2.webp" alt="" loading="lazy">
-            <div class="in"><small>FIGHT</small>
+            <div class="in">
               <h3>本格派・選手</h3>
-              <p>技術を磨く、試合を目指す(大人)</p><span class="go">クラスを見る</span>
+              <p>技術を磨く、試合を目指す</p><span class="go">クラスを見る</span>
             </div>
           </button>
         </div>
 
-        <!-- キッズ -->
         <div class="panel on" id="panel-kids">
           <div class="panel-head">
             <div>
-              <span class="for">キッズコース</span>
-              <h3>礼儀・自信・心と身体の強さを育てます</h3>
+              <h3>所沢の子供向け格闘技。礼儀・自信・心と身体の強さを育てます</h3>
               <p>お子さまのレベルに合わせて時間を分け、それぞれに合った指導を行っています。楽しさと礼儀の両方を大切にし、時にはメリハリをつけて指導します。初めて武道を習うお子さまにもおすすめです。
               </p>
+              <span class="price-line">月謝 8,000円(税込・幼少中高生)<a href="#fee">料金を見る</a></span>
             </div>
-            <img src="images/kids-seiza.webp" alt="正座して先生の話を聞く子供たち" loading="lazy">
+            <img src="images/kids-seiza.webp" alt="正座して先生の話を聞く子供たち" loading="lazy" width="1600" height="1067">
           </div>
           <p class="cls-title">キッズのクラス</p>
           <div class="cls-grid">
-            <div class="cls"><img src="images/kids-train.webp" alt="" loading="lazy">
+            <div class="cls"><img src="images/kids-train.webp" alt="空手の稽古をする子供たち" loading="lazy">
               <div class="tx">
                 <h4>空手クラス キッズ</h4>
                 <p>礼儀・自信・心と身体の強さを育むクラスです。</p>
               </div>
             </div>
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/kid-mma1.webp" alt=""
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/kid-mma1.webp" alt="指導員と楽しく練習する子供"
                 loading="lazy">
               <div class="tx">
                 <h4>柔術クラス キッズ</h4>
                 <p>身体を動かしながら、自分で考える力も育てます。</p>
               </div>
             </div>
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/kid-mma2.webp" alt=""
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/kid-mma2.webp" alt="組み技を練習する子供"
                 loading="lazy">
               <div class="tx">
                 <h4>レスリングクラス キッズ</h4>
@@ -1038,78 +1012,78 @@
             </div>
           </div>
           <div class="foot"><a class="btn btn-primary" href="#taiken">お子さまの見学・体験を申し込む</a><span>塾と一緒に学べる<a
-                href="https://tz-dojo.com/bunbu-ryodo/"
-                style="text-decoration:underline">文武両道パック</a>もあります</span></div>
+                class="t" href="https://tz-dojo.com/bunbu-ryodo/">文武両道パック</a>もあります</span></div>
         </div>
 
-        <!-- 健康 -->
         <div class="panel" id="panel-health">
           <div class="panel-head">
             <div>
-              <span class="for">健康・初心者コース(大人)</span>
-              <h3>運動不足の解消、健康づくりに</h3>
-              <p>「運動不足を解消したい」「楽しく身体を動かしたい」という方に。男女問わず、格闘技が初めての方も、自分のペースで続けられます。女性も多く通っています。</p>
+              <h3>所沢で運動不足の解消・健康づくり。初心者や女性も通えます</h3>
+              <p>「運動不足を解消したい」「楽しく身体を動かしたい」という方に。男女問わず、格闘技が初めての方も、自分のペースで続けられます。</p>
+              <span class="price-line">月謝 10,000円(一般)・女性 9,000円(税込)<a href="#fee">料金を見る</a></span>
             </div>
-            <img src="images/woman.webp" alt="帯を持つ黒帯の女性" loading="lazy" style="object-position:center 30%">
+            <img src="images/woman.webp" alt="黒帯を手に笑顔の女性会員" loading="lazy" style="object-position:center 30%"
+              width="1200" height="1200">
           </div>
           <p class="cls-title">健康・初心者のクラス</p>
           <div class="cls-grid">
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/adult-spar.webp" alt=""
-                loading="lazy">
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/adult-spar.webp"
+                alt="ミットを使ったキックボクシングの練習" loading="lazy">
               <div class="tx">
                 <h4>ビギナーキックボクシングクラス</h4>
                 <p>パンチやキックの基本から丁寧に指導。途中参加もできます。</p>
               </div>
             </div>
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/mma3.webp" alt="" loading="lazy">
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/mma3.webp" alt="打撃の練習をする会員"
+                loading="lazy">
               <div class="tx">
                 <h4>一般クラス(キックボクシング＋空手)</h4>
                 <p>初心者から経験者まで。自分の好きな時間に練習できます。</p>
               </div>
             </div>
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/gym.webp" alt="" loading="lazy"
-                style="object-position:center 35%">
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/gym.webp" alt="道場で自由に身体を動かす会員"
+                loading="lazy" style="object-position:center 35%">
               <div class="tx">
                 <h4>フリークラス</h4>
                 <p>筋トレ、サンドバッグ、ミットなど、自分のペースで身体を動かせます。</p>
               </div>
             </div>
           </div>
-          <div class="foot"><a class="btn btn-primary" href="#taiken">無料の見学・体験を申し込む</a></div>
+          <div class="foot"><a class="btn btn-primary" href="#taiken">無料で見学・体験を申し込む</a></div>
         </div>
 
-        <!-- 本格派 -->
         <div class="panel" id="panel-fight">
           <div class="panel-head">
             <div>
-              <span class="for">本格派・選手コース(大人)</span>
-              <h3>技術を磨く。試合を目指す方も応援します</h3>
+              <h3>所沢で技術を磨く。試合を目指す方も応援します</h3>
               <p>キックボクシング、空道、総合格闘技など、それぞれの目標やレベルに合わせた指導を行います。内弟子も募集中です。</p>
+              <span class="price-line">月謝 10,000円(一般)・選手希望は特別優遇制度<a href="#fee">料金を見る</a></span>
             </div>
-            <img src="images/mma1.webp" alt="組み合って練習する選手" loading="lazy">
+            <img src="images/mma1.webp" alt="組み合って練習する選手" loading="lazy" width="1600" height="1067">
           </div>
           <p class="cls-title">本格派・選手のクラス</p>
           <div class="cls-grid">
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/mma2.webp" alt="" loading="lazy">
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/mma2.webp" alt="ミット打ちをする選手"
+                loading="lazy">
               <div class="tx">
                 <h4>選手クラス</h4>
                 <p>試合出場や競技力の向上を目指す方のためのクラスです。</p>
               </div>
             </div>
-            <div class="cls"><img src="images/sensei-kick.webp" alt="" loading="lazy">
+            <div class="cls"><img src="images/sensei-kick.webp" alt="空手の蹴りを見せる指導員" loading="lazy">
               <div class="tx">
                 <h4>空手クラス</h4>
                 <p>初心者から黒帯まで。3ヶ月に一度、昇級審査があります。</p>
               </div>
             </div>
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/adult-ground.webp" alt=""
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/adult-ground.webp" alt="寝技を練習する会員"
                 loading="lazy">
               <div class="tx">
                 <h4>柔術クラス(グラップリング含む)</h4>
                 <p>初心者向けのクラスもあり、先輩が丁寧に指導します。</p>
               </div>
             </div>
-            <div class="cls"><span class="tmp">仮の写真</span><img src="images/adult-clinch.webp" alt=""
+            <div class="cls"><span class="tmp">仮の写真</span><img src="images/adult-clinch.webp" alt="組み技を練習する会員"
                 loading="lazy">
               <div class="tx">
                 <h4>レスリングクラス</h4>
@@ -1117,95 +1091,37 @@
               </div>
             </div>
           </div>
-          <div class="foot"><a class="btn btn-primary" href="#taiken">無料の見学・体験を申し込む</a></div>
+          <div class="foot"><a class="btn btn-primary" href="#taiken">無料で見学・体験を申し込む</a></div>
         </div>
         <p class="also">どのコースか迷う方は、見学・体験のときにご相談ください。</p>
       </div>
     </section>
 
-    <!-- 選ばれる理由 -->
+    <!-- 理由 -->
     <section>
       <div class="wrap">
         <span class="eyebrow">WHY US</span>
         <h2>初めてでも続けやすい、3つの理由</h2>
         <div class="reasons">
-          <div class="reason">
-            <div class="n">1</div>
+          <div class="reason"><span class="n">01</span>
             <h3>子供から大人まで、幅広く通える</h3>
             <p>初心者、女性、お子さまから経験者まで参加できる道場です。一人ひとりの経験や体力、目標に合わせて指導します。</p>
           </div>
-          <div class="reason">
-            <div class="n">2</div>
+          <div class="reason"><span class="n">02</span>
             <h3>全てのクラスに参加できる</h3>
             <p>月謝だけで全クラスに参加できます。筋トレができるトレーニング施設も使い放題です。</p>
           </div>
-          <div class="reason">
-            <div class="n">3</div>
+          <div class="reason"><span class="n">03</span>
             <h3>実績のある指導員が教える</h3>
             <p>空道の世界大会で三位入賞の責任者をはじめ、各競技で実績のある指導員がそろっています。</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- スケジュール -->
-    <section class="sched" id="schedule">
-      <div class="wrap">
-        <span class="eyebrow">SCHEDULE</span>
-        <h2>クラススケジュール</h2>
-        <div class="box">
-          <a href="images/schedule.png" target="_blank" rel="noopener"><img src="images/schedule.png"
-              alt="所沢道場のクラススケジュール" loading="lazy"></a>
-          <p class="note">※ 審査や試合により、休館となる場合がございます。<br>※ デモでは現行サイトの画像を表示しています。本番ではコース別の文字の表にします。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 指導員 -->
-    <section id="instructor">
-      <div class="wrap">
-        <span class="eyebrow">INSTRUCTOR</span>
-        <h2>指導員</h2>
-        <p class="lead">競技ごとに実績のある指導員が、丁寧に教えます。</p>
-        <div class="insts">
-          <div class="ins lead-i"><img src="images/kato-tomoaki-1.jpg" alt="加藤智亮" loading="lazy">
-            <div class="tx"><span class="role">責任者</span>
-              <h3>加藤 智亮</h3>
-              <p>空道 世界大会 三位入賞。全日本選手権を3回制覇。</p>
-            </div>
-          </div>
-          <div class="ins"><img src="images/ogawa.jpg" alt="小川悠太" loading="lazy">
-            <div class="tx"><span class="role">コーチ ／ 選手</span>
-              <h3>小川 悠太</h3>
-              <p>STRIKE NEXUS 初代ウェルター級王者。</p>
-            </div>
-          </div>
-          <div class="ins"><img src="images/noguchi.jpg" alt="野口篤史" loading="lazy">
-            <div class="tx"><span class="role">レスリング＆MMA</span>
-              <h3>野口 篤史</h3>
-              <p>指導実績に2024年パリ五輪の金メダリスト。</p>
-            </div>
-          </div>
-          <div class="ins"><img src="images/echigo.jpg" alt="越後伊織" loading="lazy">
-            <div class="tx"><span class="role">柔術</span>
-              <h3>越後 伊織</h3>
-              <p>全日本ブラジリアン柔術選手権 黒帯 優勝。</p>
-            </div>
-          </div>
-          <div class="ins"><img src="images/ichikawa.jpg" alt="市川幸法" loading="lazy">
-            <div class="tx"><span class="role">空手</span>
-              <h3>市川 幸法</h3>
-              <p>空手の指導歴は20年以上。</p>
-            </div>
-          </div>
-        </div>
-        <p style="margin-top:22px"><a class="btn btn-ghost"
-            href="https://tz-dojo.com/instructor/">指導員・選手を全員見る</a></p>
+        <p class="voice">※ デモ用の表示: ここに「保護者・会員の声」が入ります(現在、集めていただく予定)。</p>
       </div>
     </section>
 
     <!-- 料金 -->
-    <section id="fee" style="background:var(--tint)">
+    <section class="gray" id="fee">
       <div class="wrap">
         <span class="eyebrow">PRICE</span>
         <h2>料金</h2>
@@ -1250,35 +1166,68 @@
       </div>
     </section>
 
-    <!-- 体験 -->
-    <section id="taiken">
+    <!-- スケジュール -->
+    <section class="sched" id="schedule">
       <div class="wrap">
-        <span class="eyebrow">TRIAL</span>
-        <h2>まずは見学・体験から</h2>
-        <p class="lead">見学は完全無料、体験会は1,000円(高校生以下は無料)です。運動できる服装、替えの下着、飲み物、タオルをご用意ください。</p>
-        <div class="flow">
-          <div><span class="s">STEP 1</span>
-            <h3>LINEか電話で連絡</h3>
-            <p>見学・体験の希望日をお知らせください。</p>
+        <span class="eyebrow">SCHEDULE</span>
+        <h2>所沢道場のクラススケジュール</h2>
+        <div class="box">
+          <a href="images/schedule.png" target="_blank" rel="noopener"><img src="images/schedule.png"
+              alt="所沢道場のクラススケジュール表(キックボクシング、空手、柔術、レスリングなど)" loading="lazy" width="1400" height="900"></a>
+          <p class="note">※ 審査や試合により、休館となる場合がございます。<br>※ デモでは現行サイトの画像を表示しています。本番ではコース別の文字の表にします。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 指導員 -->
+    <section id="instructor">
+      <div class="wrap">
+        <span class="eyebrow">INSTRUCTOR</span>
+        <h2>指導員</h2>
+        <p class="lead">競技ごとに実績のある指導員が、丁寧に教えます。</p>
+        <div class="insts">
+          <div class="ins"><img src="images/kato-tomoaki-1.jpg" alt="責任者 加藤智亮" loading="lazy" width="600"
+              height="800">
+            <div class="tx"><span class="role">責任者</span>
+              <h3>加藤 智亮</h3>
+              <p>空道 世界大会 三位入賞。全日本選手権を3回制覇。</p>
+            </div>
           </div>
-          <div><span class="s">STEP 2</span>
-            <h3>見学・体験に来る</h3>
-            <p>動きやすい服装でお越しください。</p>
+          <div class="ins"><img src="images/ogawa.jpg" alt="コーチ 小川悠太" loading="lazy" width="600" height="800">
+            <div class="tx"><span class="role">コーチ ／ 選手</span>
+              <h3>小川 悠太</h3>
+              <p>STRIKE NEXUS 初代ウェルター級王者。</p>
+            </div>
           </div>
-          <div><span class="s">STEP 3</span>
-            <h3>ご入会</h3>
-            <p>納得してからご入会いただけます。</p>
+          <div class="ins"><img src="images/noguchi.jpg" alt="レスリング＆MMAコーチ 野口篤史" loading="lazy" width="600"
+              height="800">
+            <div class="tx"><span class="role">レスリング＆MMA</span>
+              <h3>野口 篤史</h3>
+              <p>指導実績に2024年パリ五輪の金メダリスト。</p>
+            </div>
+          </div>
+          <div class="ins"><img src="images/echigo.jpg" alt="柔術コーチ 越後伊織" loading="lazy" width="600"
+              height="800">
+            <div class="tx"><span class="role">柔術</span>
+              <h3>越後 伊織</h3>
+              <p>全日本ブラジリアン柔術選手権 黒帯 優勝。</p>
+            </div>
+          </div>
+          <div class="ins"><img src="images/ichikawa.jpg" alt="空手指導員 市川幸法" loading="lazy" width="600"
+              height="800">
+            <div class="tx"><span class="role">空手</span>
+              <h3>市川 幸法</h3>
+              <p>空手の指導歴は20年以上。</p>
+            </div>
           </div>
         </div>
-        <p style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px">
-          <a class="btn btn-line" href="https://lin.ee/Tqu5nBt">公式LINEで申し込む</a>
-          <a class="btn btn-primary" href="tel:07084416154">電話する 070-8441-6154</a>
-        </p>
+        <p style="margin-top:22px"><a class="btn btn-outline"
+            href="https://tz-dojo.com/instructor/">指導員・選手を全員見る</a></p>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" style="background:var(--tint)">
+    <section class="gray" id="faq">
       <div class="wrap">
         <span class="eyebrow">FAQ</span>
         <h2>よくある質問</h2>
@@ -1306,7 +1255,35 @@
           <summary>駐車場はありますか？</summary>
           <p>はい、車20台分の駐車スペースがあり、会員の方は自由に利用可能です。自転車のスペースもあります。</p>
         </details>
-        <p style="margin-top:18px"><a class="btn btn-ghost" href="https://tz-dojo.com/qa/">その他の質問を見る</a></p>
+        <p style="margin-top:18px"><a class="btn btn-outline" href="https://tz-dojo.com/qa/">その他の質問を見る</a></p>
+      </div>
+    </section>
+
+    <!-- 体験(最後の行動) -->
+    <section class="trial" id="taiken">
+      <div class="wrap">
+        <span class="eyebrow">TRIAL</span>
+        <h2>まずは見学だけでもOKです</h2>
+        <p class="lead">見学は完全無料。体験会は1,000円(高校生以下は無料)です。運動できる服装、替えの下着、飲み物、タオルをご用意ください。</p>
+        <div class="flow">
+          <div><span class="s">STEP 1</span>
+            <h3>LINEか電話で連絡</h3>
+            <p>見学・体験の希望日をお知らせください。</p>
+          </div>
+          <div><span class="s">STEP 2</span>
+            <h3>見学・体験に来る</h3>
+            <p>動きやすい服装でお越しください。</p>
+          </div>
+          <div><span class="s">STEP 3</span>
+            <h3>納得してからご入会</h3>
+            <p>その場で決める必要はありません。</p>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="btn btn-line" href="https://lin.ee/Tqu5nBt">LINEで見学・体験を申し込む</a>
+          <a class="btn btn-primary" href="tel:07084416154">電話で申し込む</a>
+        </div>
+        <span class="tel">お電話 <b>070-8441-6154</b></span>
       </div>
     </section>
 
@@ -1314,7 +1291,7 @@
     <section id="access">
       <div class="wrap">
         <span class="eyebrow">ACCESS</span>
-        <h2>アクセス</h2>
+        <h2>アクセス(所沢駅 徒歩15分・駐車場20台)</h2>
         <div class="access">
           <dl>
             <dt>住所</dt>
@@ -1326,60 +1303,38 @@
             <dt>設備</dt>
             <dd>1階: トレーニング・筋トレ・ロッカー設備<br>2階: 柔術・フリートレーニング設備<br>シャワー/トイレ</dd>
             <dt>電話</dt>
-            <dd><a href="tel:07084416154" style="color:var(--accent-d);font-weight:700">070-8441-6154</a></dd>
+            <dd><a href="tel:07084416154" style="color:var(--accent);font-weight:700">070-8441-6154</a></dd>
           </dl>
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12944.758220649615!2d139.47056812982356!3d35.79527954249339!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x26b9f3dad384f3db!2z6Kqg55yf5Lya6aSoIOaJgOayoumBk-WgtO-8iOepuuaJi--8i-OCreODg-OCr-ODnOOCr-OCt-ODs-OCsO-8iQ!5e0!3m2!1sja!2sjp!4v1570958109375!5m2!1sja!2sjp"
-            loading="lazy" title="所沢道場の地図"></iframe>
+            loading="lazy" title="SSKK所沢道場の地図"></iframe>
         </div>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="wrap">
-        <h2>まずは見学だけでもOKです</h2>
-        <p class="lead" style="margin:10px auto 0;color:#dbe3f2">お子さまも大人の方も、お気軽にお問い合わせください。</p>
-        <div class="cta">
-          <a class="btn btn-line" href="https://lin.ee/Tqu5nBt">公式LINEで問い合わせる</a>
-          <a class="btn btn-primary" href="tel:07084416154">電話で問い合わせる</a>
-        </div>
-        <a class="tel" href="tel:07084416154">070-8441-6154</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
+      <p><strong>SSKK所沢道場</strong>　〒359-0034 埼玉県所沢市東新井町253 山二ビル　TEL 070-8441-6154</p>
       <p><a href="https://www.instagram.com/sskkdojo/">Instagram</a> ／ <a
           href="https://tz-dojo.com/privacy/">プライバシーポリシー</a> ／ <a href="https://tz-dojo.com/about/">会社概要</a>
       </p>
-      <p style="margin-top:8px">© 日本空手連盟 所沢道場　※これはデザイン確認用のデモです</p>
+      <p>© 日本空手連盟 所沢道場　※これはデザイン確認用のデモです</p>
     </div>
   </footer>
 
   <div class="bar">
-    <a href="#taiken">無料見学・体験</a>
+    <a href="#taiken">無料で見学・体験</a>
     <a href="https://lin.ee/Tqu5nBt">LINE相談</a>
   </div>
 
-  <div class="theme"><b>配色(デモ用)</b>
-    <button class="a on" data-t="a" title="赤×紺"></button><button class="b" data-t="b"
-      title="ティール×オレンジ"></button><button class="c" data-t="c" title="青×黄"></button>
-  </div>
-
   <script>
-    // コース切り替え
     const picks = document.querySelectorAll('.pick'), panels = document.querySelectorAll('.panel');
     function show(k) {
-      picks.forEach(p => p.classList.toggle('on', p.dataset.tab === k));
+      picks.forEach(p => { const on = p.dataset.tab === k; p.classList.toggle('on', on); p.setAttribute('aria-selected', on) });
       panels.forEach(p => p.classList.toggle('on', p.id === 'panel-' + k));
     }
     picks.forEach(p => p.addEventListener('click', () => { show(p.dataset.tab); document.getElementById('panel-' + p.dataset.tab).scrollIntoView({ behavior: 'smooth', block: 'start' }) }));
-    // 配色切り替え
-    document.querySelectorAll('.theme button').forEach(b => b.addEventListener('click', () => {
-      document.body.dataset.theme = b.dataset.t;
-      document.querySelectorAll('.theme button').forEach(x => x.classList.toggle('on', x === b));
-    }));
   </script>
 </body>
 
