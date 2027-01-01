@@ -584,151 +584,6 @@
       color: var(--mute)
     }
 
-    /* 本格派・実績 */
-    .pro {
-      background: var(--navy);
-      color: #fff
-    }
-
-    .pro h2 {
-      color: #fff
-    }
-
-    .pro .eyebrow {
-      color: #aebbd3
-    }
-
-    .pro .lead {
-      color: #d5deee
-    }
-
-    .pro-top {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 36px;
-      align-items: center
-    }
-
-    .pro-top img {
-      width: 100%;
-      border-radius: 16px;
-      aspect-ratio: 3/2;
-      object-fit: cover
-    }
-
-    .badges {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 22px
-    }
-
-    .badge {
-      background: rgba(255, 255, 255, .09);
-      border: 1px solid rgba(255, 255, 255, .16);
-      border-radius: 14px;
-      padding: 14px 16px
-    }
-
-    .badge b {
-      display: block;
-      font-size: 17px;
-      line-height: 1.4;
-      color: #fff
-    }
-
-    .badge span {
-      display: block;
-      font-size: 13px;
-      color: #c5d0e4;
-      margin-top: 4px;
-      line-height: 1.6
-    }
-
-    .pro-photos {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-top: 28px
-    }
-
-    .pro-photos img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      border-radius: 12px
-    }
-
-    .results {
-      margin-top: 28px;
-      background: rgba(255, 255, 255, .07);
-      border-radius: 16px;
-      padding: 20px 22px
-    }
-
-    .results h3 {
-      color: #fff;
-      font-size: 17px;
-      margin-bottom: 8px
-    }
-
-    .results ul {
-      list-style: none;
-      display: grid;
-      gap: 2px
-    }
-
-    .results li a {
-      display: grid;
-      grid-template-columns: 96px 1fr;
-      gap: 10px;
-      padding: 8px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, .12);
-      font-size: 15px
-    }
-
-    .results li a:hover {
-      text-decoration: underline
-    }
-
-    .results time {
-      color: #aebbd3;
-      font-size: 13px
-    }
-
-    .pro .cta {
-      margin-top: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px
-    }
-
-    @media(max-width:800px) {
-      .pro-top {
-        grid-template-columns: 1fr
-      }
-
-      .badges {
-        grid-template-columns: 1fr
-      }
-
-      .pro-photos {
-        grid-template-columns: 1fr 1fr
-      }
-
-      .pro-photos img {
-        height: 160px
-      }
-
-      .pro-photos img:last-child {
-        display: none
-      }
-
-      .results li a {
-        grid-template-columns: 1fr;
-        gap: 0
-      }
-    }
 
     /* 理由 */
     .reasons {
@@ -1179,8 +1034,7 @@
       <nav aria-label="メインメニュー">
         <ul>
           <li><a href="#courses">コース・クラス</a></li>
-          <li><a href="#pro">実績</a></li>
-          <li><a href="#fee">料金</a></li>
+            <li><a href="#fee">料金</a></li>
           <li><a href="#schedule">スケジュール</a></li>
           <li><a href="#instructor">指導員</a></li>
           <li><a href="#faq">よくある質問</a></li>
@@ -1376,57 +1230,12 @@
           </div>
           <div class="foot"><a class="btn btn-line" href="https://lin.ee/Tqu5nBt"><svg aria-hidden="true">
                 <use href="#i-line" />
-              </svg>無料の見学・体験をLINEで申込み</a><a class="t" href="#pro">実績と試合結果を見る</a></div>
+              </svg>無料の見学・体験をLINEで申込み</a><a class="t" href="#instructor">指導員の実績を見る</a></div>
         </div>
         <p class="also">どのコースか迷う方は、見学・体験のときにご相談ください。</p>
       </div>
     </section>
 
-    <!-- 本格派・実績 -->
-    <section class="pro" id="pro">
-      <div class="wrap">
-        <div class="pro-top">
-          <div>
-            <span class="eyebrow">RESULTS</span>
-            <h2>本格派の道場です。<br>世界大会、王者、五輪の指導実績。</h2>
-            <p class="lead">責任者は空道の世界大会で三位入賞。各競技で実績のある指導員が、初心者から選手まで教えます。</p>
-            <div class="badges">
-              <div class="badge"><b>空道 世界大会 三位入賞</b><span>加藤 智亮(2018 北斗旗 第五回世界空道選手権大会 -250)</span></div>
-              <div class="badge"><b>全日本空道体力別選手権 3回制覇</b><span>加藤 智亮(2015・2017・2021 -250)</span></div>
-              <div class="badge"><b>STRIKE NEXUS 初代ウェルター級王者</b><span>小川 悠太(ほかにMA日本ウェルター級王者など)</span></div>
-              <div class="badge"><b>パリ五輪 金メダリストを指導</b><span>野口 篤史(2024年 指導実績)</span></div>
-              <div class="badge"><b>全日本ブラジリアン柔術 黒帯 優勝</b><span>越後 伊織(2021 JBJJF 黒帯ルースター級)</span></div>
-              <div class="badge"><b>プロ戦績 12戦7勝3敗2分</b><span>加藤 智亮(キックボクシング)</span></div>
-            </div>
-          </div>
-          <img src="images/team.webp" alt="道場に集まった選手と会員たち" loading="lazy" width="1600" height="1067">
-        </div>
-        <div class="pro-photos">
-          <img src="images/mma1.webp" alt="寝技を練習する選手たち" loading="lazy">
-          <img src="images/adult-spar.webp" alt="スパーリングをする選手" loading="lazy">
-          <img src="images/adult-kid.webp" alt="大人と子供が握手する様子" loading="lazy">
-        </div>
-        <div class="results">
-          <h3>最近の試合結果・お知らせ</h3>
-          <ul>
-            <li><a
-                href="https://tz-dojo.com/news/"><time>2026.05.03</time><span>代表の加藤が全日本柔術で優勝しました！</span></a>
-            </li>
-            <li><a href="https://tz-dojo.com/news/"><time>2026.05.03</time><span>ソウスケ見事一般上級で優勝！！</span></a>
-            </li>
-            <li><a href="https://tz-dojo.com/news/"><time>2026.05.03</time><span>武1ラウンドKO勝利！</span></a></li>
-            <li><a href="https://tz-dojo.com/news/"><time>2026.05.03</time><span>悠太先生試合決定！！</span></a></li>
-          </ul>
-        </div>
-        <div class="cta">
-          <a class="btn btn-line" href="https://lin.ee/Tqu5nBt"><svg aria-hidden="true">
-              <use href="#i-line" />
-            </svg>選手志望の相談・見学をLINEで申込み</a>
-          <a class="btn btn-outline" style="color:#fff;border-color:#fff;background:transparent"
-            href="https://tz-dojo.com/instructor/">指導員・選手を全員見る</a>
-        </div>
-      </div>
-    </section>
 
     <!-- 理由 -->
     <section>
